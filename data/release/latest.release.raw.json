@@ -44,7 +44,7 @@
   "discussion_url": "https://github.com/lllyasviel/Fooocus/discussions/3508",
   "reactions": {
     "url": "https://api.github.com/repos/lllyasviel/Fooocus/releases/169712814/reactions",
-    "total_count": 97,
+    "total_count": 98,
     "+1": 48,
     "-1": 0,
     "laugh": 4,
@@ -52,7 +52,7 @@
     "confused": 0,
     "heart": 35,
     "rocket": 0,
-    "eyes": 7
+    "eyes": 8
   },
   "mentions_count": 1
 }
