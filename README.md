@@ -36,22 +36,22 @@ Total: **197,131** lines of code across **258** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 54,162 · **Forks**: 8,553 · **Open issues**: 1,672 · **Contributors**: 59
+- **Stars**: 54,178 · **Forks**: 8,552 · **Open issues**: 1,672 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 448 · **Open PRs**: 68 · **Closed issues**: 1420 · **Open issues**: 252 · **Commits**: 1144
+- **Releases**: 21 · **Merged PRs**: 448 · **Open PRs**: 67 · **Closed issues**: 1420 · **Open issues**: 252 · **Commits**: 1144
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 3 | 0 | 3 | 0 |
-| 90d | 2026-09-28 | 0 | 0 | 3 | 0 | 5 | 0 |
-| last180d | 2026-06-30 | 0 | 0 | 13 | 0 | 12 | 0 |
-| 360d | 2026-01-01 | 0 | 0 | 18 | 4 | 38 | 0 |
-| last720d | 2025-01-06 | 0 | 3 | 25 | 65 | 59 | 3 |
+| 30d | 2026-11-28 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 1 | 0 | 3 | 0 |
+| 90d | 2026-09-29 | 0 | 0 | 2 | 0 | 5 | 0 |
+| last180d | 2026-07-01 | 0 | 0 | 12 | 0 | 12 | 0 |
+| 360d | 2026-01-02 | 0 | 0 | 17 | 4 | 38 | 0 |
+| last720d | 2025-01-07 | 0 | 3 | 24 | 65 | 59 | 3 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for Fooocus lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:25:15Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:22:40Z._
